@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Success Message</title>
+    
+  <Link rel="Stylesheet" href="Style.css">
+  
+   <Link rel="stylesheet" href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' >
+  
+</head>
+<body>
+   
+  
+  <!------Success message session----->
+  
+ <section class="success" id="successMessage">
+    <Img src="./image/icon-success.svg" alt="Image">
+    
+    <!-----Message--------->
+  
+      <h1>Thanks for<br> subscribing!</h1>
+    <div class="follow">
+      <p> A confirmation email has been sent to <span id="subscriberEmail"></span>.
+  Please open it and click the button inside to confirm your subscription</p>
+
+   </div>
+   
+   <div class="click">
+     
+      <Input type="submit" value="Dismiss message" class="submit" id="dismissBtn">
+      
+     </div>
+       
+   
+      
+ </section>
+   
+   
+  <!---js linked to html----->
+   <script>
+
+    const savedEmail = localStorage.getItem("subscriberEmail");
+
+    document.getElementById("subscriberEmail").textContent = savedEmail;
+
+
+    const dismissBtn = document.getElementById("dismissBtn");
+
+    dismissBtn.addEventListener("click", function(){
+
+        window.location.href = "index.html";
+
+    });
+
+</script>
+ </body>
+</html>

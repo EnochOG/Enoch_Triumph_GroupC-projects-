@@ -1,0 +1,323 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    font-family: "Roboto", sans-serif;
+    scroll-behaviour:smooth;
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+
+
+html, body{
+    font-family: "Roboto", sans-serif;
+    font-weight:400px;
+    align-items:center;
+    justify-content:center;
+    
+    
+}
+
+:root {
+     
+  --text-color-one: hsl(235, 18%, 26%);
+  --text-color-two: hsl(234, 29%, 20%);
+  --p-font-size:16px;
+  --bg-color-one: hsl(4, 100%, 67%);
+  --text-color-three:hsl(0, 0%,58%);
+  --text-color-four:hsl(0, 0%, 100%);
+  --text-color-five:hsl(4, 100%, 67%);
+  
+  }
+  
+  
+.text-section {
+      padding: 40px 25px;
+      line-height:1.5;
+      position:relative;
+      color:var(--text-color-one);
+      
+      
+    
+}
+
+
+.text-section h1{
+     font-weight:800;
+    
+    
+}
+
+.text-section p{
+    position: relative;
+    font-size:var(--p-font-size);
+    font-weight:20rem;
+    margin-top:17px;
+    margin-bottom:30px;
+    font-weight:500;
+    
+}
+
+.list{
+  
+    gap:25px;
+    line-height:1.4;
+    
+    
+    
+}
+
+  .list ul li{
+     
+     
+     margin:5px 0px;
+     position:relative;
+    display:flex;
+    align-items:flex-start;
+     line-height:1.5;
+     font-weight:500;
+    
+  }
+  
+  .list ul li img{
+       margin-right:0.8rem;
+  }
+  
+  
+      
+  .Email-section{
+       font-family: "Roboto", sans-serif;
+       width:100%;
+       padding:10px 25px;
+       line-height:1;
+       
+  }
+  
+  .Email{
+      margin-bottom:10px;
+      
+  }
+  
+ .Email label{
+      color:var(--text-color-two);
+      font-weight:bold;
+      font-size:14px;
+      
+     
+  }
+      
+      
+   .Email input{
+       width:100%;
+       display: inline-block;
+       font-size:16px;
+       padding:14px;
+       border-radius:7px;
+    border:1px solid var(--text-color-three);
+     margin-top:10px;
+     padding-left:23px;
+      outline:none;
+      box-shadow:none;
+       
+   }
+   
+  .Email input:focus{
+    border: 1px solid var(--text-color-three);
+}
+     
+    .Email .Text span{
+    color: hsl(4, 100%, 67%);
+    font-size: 14px;
+    display:none;
+    font-weight:bold;
+    font-size:12px;
+     
+}
+   
+  
+
+
+
+    .Email .Text{
+    display:flex;
+    justify-content: space-between;
+    
+}
+ 
+    
+        
+         
+    .subscribe .submit{
+      width:100%;
+      display: inline-block;
+      font-size:16px;
+      font-weight:600;
+      padding:16px;
+      border-radius:7px;
+      border:none;
+    background-color:var(--text-color-two);
+      color:var(--text-color-four);
+      margin:10px 0px;
+      margin-bottom:25px;
+      transition:all .45s ease;
+      
+   }
+      
+    .subscribe .submit:hover{
+       transform:scale(1);
+       cursor:pointer;
+     background: linear-gradient(135deg, #ff527b, #ff6a3a);
+   }
+   
+   
+   /* Invalid state */
+   
+    input.invalid{
+    border-color: hsl(4, 100%, 67%);
+    background-color: hsla(4, 100%, 67%, 0.1);
+    color: hsl(4, 100%, 67%);
+    
+    }
+   
+   /****** Success message ********/
+   
+  .success {
+    font-family: "Roboto", sans-serif;
+    scroll-behaviour:smooth;
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    align-items:center ;
+    justify-content:center;
+    color:var(--text-color-one);
+    
+  }
+  
+  .success img{
+      margin-left: 30px;
+       margin-top:150px;
+      
+  }
+  
+  .success h1{
+       margin-left: 30px;
+      margin-top:30px;
+      font-size:40px;
+      font-weight:800;
+      margin-bottom:20px;
+  }
+  
+  .follow p{
+      margin-left:30px;
+      font-weight:500;
+      line-height:22px;
+      
+  }
+  
+  .follow span{
+      font-weight:900;
+      
+  }
+  
+  .click .submit {
+      width:88%;
+      margin-top:260px;
+      margin-bottom:40px;
+      margin-left:30px;
+      padding:16px;
+      font-size:16px;
+      font-weight:600;
+       border-radius:7px;
+      border:none;
+    background-color:var(--text-color-two);
+      color:var(--text-color-four);
+     transition:all .45s ease;
+  }
+  
+  
+      
+  
+  
+/* DESKTOP SCREEN */
+@media screen and (min-width: 1440px){
+
+    body{
+        background: hsl(235, 18%, 26%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .container{
+        width: 930px;
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+        justify-content: space-between;
+
+        background: white;
+        padding: 25px;
+        border-radius: 30px;
+        gap: 40px;
+    }
+
+    .image-section{
+        width: 45%;
+    }
+
+    .image-section img{
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+        object-fit: cover;
+    }
+
+    .text-section{
+        width: 55%;
+        padding: 20px;
+    }
+
+    .text-section h1{
+        font-size: 3.5rem;
+        margin-bottom: 20px;
+        color: hsl(234, 29%, 20%);
+    }
+
+    .text-section p{
+        font-size: 16px;
+        line-height: 1.7;
+        margin-bottom: 15px;
+    }
+
+    .list{
+        margin: 25px 0;
+    }
+
+  .list ul li{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .Email label{
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+  .Email input{
+        width: 100%;
+        padding: 18px;
+        border-radius: 10px;
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+
+    .subscribe submit{
+        width: 100%;
+        padding: 18px;
+        border-radius: 10px;
+        font-size: 15px;
+        font-weight: bold;
+    }
+}
